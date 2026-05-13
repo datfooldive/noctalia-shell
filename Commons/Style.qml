@@ -76,7 +76,7 @@ Singleton {
   readonly property real effectiveBarOpacity: PowerProfileService.noctaliaPerformanceMode ? 1.0 : Settings.data.bar.backgroundOpacity
 
   // Shadows
-  readonly property real shadowOpacity: 0.85
+  readonly property real shadowOpacity: Settings.data.general.shadowOpacity
   readonly property real shadowBlur: 1.0
   readonly property int shadowBlurMax: 22
   readonly property real shadowHorizontalOffset: Settings.data.general.shadowOffsetX

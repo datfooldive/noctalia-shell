@@ -320,6 +320,7 @@ Singleton {
       property bool enableLockScreenMediaControls: false
       property bool enableShadows: true
       property bool enableBlurBehind: true
+      property real shadowOpacity: 0.85
       property string shadowDirection: "bottom_right"
       property int shadowOffsetX: 2
       property int shadowOffsetY: 3

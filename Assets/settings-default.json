@@ -100,6 +100,7 @@
     "enableLockScreenMediaControls": false,
     "enableShadows": true,
     "enableBlurBehind": true,
+    "shadowOpacity": 0.85,
     "shadowDirection": "bottom_right",
     "shadowOffsetX": 2,
     "shadowOffsetY": 3,

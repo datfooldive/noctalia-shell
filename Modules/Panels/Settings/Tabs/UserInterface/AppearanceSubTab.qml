@@ -122,6 +122,21 @@ ColumnLayout {
     }
   }
 
+  NValueSlider {
+    visible: Settings.data.general.enableShadows
+    Layout.fillWidth: true
+    label: I18n.tr("panels.user-interface.shadows-opacity-label")
+    description: I18n.tr("panels.user-interface.shadows-opacity-description")
+    from: 0
+    to: 1
+    stepSize: 0.01
+    showReset: true
+    value: Settings.data.general.shadowOpacity
+    defaultValue: Settings.getDefaultValue("general.shadowOpacity")
+    onMoved: value => Settings.data.general.shadowOpacity = value
+    text: Math.round(Settings.data.general.shadowOpacity * 100) + "%"
+  }
+
   NDivider {
     Layout.fillWidth: true
   }

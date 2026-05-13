@@ -1749,6 +1749,8 @@
       "shadows-direction-description": "Choose where the shadow is cast to.",
       "shadows-direction-label": "Shadow direction",
       "shadows-label": "Drop shadows",
+      "shadows-opacity-description": "Adjust the opacity of drop shadows.",
+      "shadows-opacity-label": "Shadow opacity",
       "title": "User Interface",
       "tooltips-description": "Enable or disable tooltips throughout the interface.",
       "tooltips-label": "Show tooltips",
